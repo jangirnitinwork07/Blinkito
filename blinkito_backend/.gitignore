@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+# Firebase service account (secret)
+firebase-adminsdk*.json

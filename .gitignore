@@ -1,0 +1,27 @@
+# Secrets & Environment files
+.env
+**/.env
+firebase-adminsdk.json
+**/firebase-adminsdk.json
+*.db
+**/*.db
+
+# Python & Virtual Environments
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Flutter & Build artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/ios/Pods/
+**/android/.gradle/
+
+# OS & Temp files
+.DS_Store
+**/.DS_Store
+icon_preview.html

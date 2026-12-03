@@ -1,0 +1,45 @@
+{
+    "hosting": {
+        "public": "build/web",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ],
+        "rewrites": [
+            {
+                "source": "**",
+                "destination": "/index.html"
+            }
+        ]
+    },
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "blinkito-app-2026",
+                    "appId": "1:502894198163:android:09e8ade9995d56294b7c66",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "ios": {
+                "default": {
+                    "projectId": "blinkito-app-2026",
+                    "appId": "1:502894198163:ios:aedd441388cd62ab4b7c66",
+                    "uploadDebugSymbols": false,
+                    "fileOutput": "ios/Runner/GoogleService-Info.plist"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "blinkito-app-2026",
+                    "configurations": {
+                        "android": "1:502894198163:android:09e8ade9995d56294b7c66",
+                        "ios": "1:502894198163:ios:aedd441388cd62ab4b7c66",
+                        "web": "1:502894198163:web:09ad9c8587050c1c4b7c66"
+                    }
+                }
+            }
+        }
+    }
+}
